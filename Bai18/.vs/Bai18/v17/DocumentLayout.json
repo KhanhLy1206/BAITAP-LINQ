@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI18\\Bai18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70D2680A-2F82-4E46-8DD4-7DC5DC3765B0}|Bai18\\Bai18.csproj|d:\\ki6\\csharp\\baitap linq\\bai18\\bai18\\bai18\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D2680A-2F82-4E46-8DD4-7DC5DC3765B0}|Bai18\\Bai18.csproj|solutionrelative:bai18\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D2680A-2F82-4E46-8DD4-7DC5DC3765B0}|Bai18\\Bai18.csproj|d:\\ki6\\csharp\\baitap linq\\bai18\\bai18\\bai18\\bai18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D2680A-2F82-4E46-8DD4-7DC5DC3765B0}|Bai18\\Bai18.csproj|solutionrelative:bai18\\bai18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI18\\Bai18\\Bai18\\Student.cs",
+              "RelativeDocumentMoniker": "Bai18\\Student.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI18\\Bai18\\Bai18\\Student.cs",
+              "RelativeToolTip": "Bai18\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:48:03.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai18.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI18\\Bai18\\Bai18\\Bai18.cs",
+              "RelativeDocumentMoniker": "Bai18\\Bai18.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI18\\Bai18\\Bai18\\Bai18.cs",
+              "RelativeToolTip": "Bai18\\Bai18.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:47:17.582Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
