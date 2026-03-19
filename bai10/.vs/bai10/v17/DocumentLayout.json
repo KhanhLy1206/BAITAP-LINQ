@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI10\\bai10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{509667AE-B312-44B2-B222-6C445AF3550C}|bai10\\bai10.csproj|d:\\ki6\\csharp\\baitap linq\\bai10\\bai10\\bai10\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509667AE-B312-44B2-B222-6C445AF3550C}|bai10\\bai10.csproj|solutionrelative:bai10\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{509667AE-B312-44B2-B222-6C445AF3550C}|bai10\\bai10.csproj|d:\\ki6\\csharp\\baitap linq\\bai10\\bai10\\bai10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{509667AE-B312-44B2-B222-6C445AF3550C}|bai10\\bai10.csproj|solutionrelative:bai10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI10\\bai10\\bai10\\Student.cs",
+              "RelativeDocumentMoniker": "bai10\\Student.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI10\\bai10\\bai10\\Student.cs",
+              "RelativeToolTip": "bai10\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:42:03.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI10\\bai10\\bai10\\Program.cs",
+              "RelativeDocumentMoniker": "bai10\\Program.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI10\\bai10\\bai10\\Program.cs",
+              "RelativeToolTip": "bai10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:41:39.682Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
