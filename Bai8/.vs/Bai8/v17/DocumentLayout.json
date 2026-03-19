@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI8\\Bai8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C90CA6-4E0B-477F-9BAE-3675354FF267}|Bai8\\Bai8.csproj|d:\\ki6\\csharp\\baitap linq\\bai8\\bai8\\bai8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C90CA6-4E0B-477F-9BAE-3675354FF267}|Bai8\\Bai8.csproj|solutionrelative:bai8\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C90CA6-4E0B-477F-9BAE-3675354FF267}|Bai8\\Bai8.csproj|d:\\ki6\\csharp\\baitap linq\\bai8\\bai8\\bai8\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C90CA6-4E0B-477F-9BAE-3675354FF267}|Bai8\\Bai8.csproj|solutionrelative:bai8\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Student.cs",
+              "RelativeDocumentMoniker": "..\\..\\BAI9\\Bai9\\Bai9\\Student.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Student.cs",
+              "RelativeToolTip": "..\\..\\BAI9\\Bai9\\Bai9\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T11:40:41.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI8\\Bai8\\Bai8\\Student.cs",
+              "RelativeDocumentMoniker": "Bai8\\Student.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI8\\Bai8\\Bai8\\Student.cs",
+              "RelativeToolTip": "Bai8\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:30:18.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bai8.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI8\\Bai8\\Bai8\\Bai8.cs",
+              "RelativeDocumentMoniker": "Bai8\\Bai8.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI8\\Bai8\\Bai8\\Bai8.cs",
+              "RelativeToolTip": "Bai8\\Bai8.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:29:36.441Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
