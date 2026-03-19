@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI15\\Bai15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{959F8A4D-7971-4D4B-999E-831C8A7E5A36}|Bai15\\Bai15.csproj|d:\\ki6\\csharp\\baitap linq\\bai15\\bai15\\bai15\\bai15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{959F8A4D-7971-4D4B-999E-831C8A7E5A36}|Bai15\\Bai15.csproj|solutionrelative:bai15\\bai15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bai15.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI15\\Bai15\\Bai15\\Bai15.cs",
+              "RelativeDocumentMoniker": "Bai15\\Bai15.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI15\\Bai15\\Bai15\\Bai15.cs*",
+              "RelativeToolTip": "Bai15\\Bai15.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:54:19.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
