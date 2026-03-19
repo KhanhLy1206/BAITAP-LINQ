@@ -1,0 +1,14 @@
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\bin\Debug\net8.0\Bai6.exe
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\bin\Debug\net8.0\Bai6.deps.json
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\bin\Debug\net8.0\Bai6.runtimeconfig.json
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\bin\Debug\net8.0\Bai6.dll
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\bin\Debug\net8.0\Bai6.pdb
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.GeneratedMSBuildEditorConfig.editorconfig
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.AssemblyInfoInputs.cache
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.AssemblyInfo.cs
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.csproj.CoreCompileInputs.cache
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.dll
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\refint\Bai6.dll
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.pdb
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\Bai6.genruntimeconfig.cache
+D:\KI6\CSHARP\BAITAP LINQ\BAI6\Bai6\Bai6\obj\Debug\net8.0\ref\Bai6.dll
