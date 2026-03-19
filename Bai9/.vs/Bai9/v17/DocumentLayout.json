@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FAC8AA6-52AA-44EE-A466-436B1ADC5C36}|Bai9\\Bai9.csproj|d:\\ki6\\csharp\\baitap linq\\bai9\\bai9\\bai9\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FAC8AA6-52AA-44EE-A466-436B1ADC5C36}|Bai9\\Bai9.csproj|solutionrelative:bai9\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FAC8AA6-52AA-44EE-A466-436B1ADC5C36}|Bai9\\Bai9.csproj|d:\\ki6\\csharp\\baitap linq\\bai9\\bai9\\bai9\\bai9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FAC8AA6-52AA-44EE-A466-436B1ADC5C36}|Bai9\\Bai9.csproj|solutionrelative:bai9\\bai9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Student.cs",
+              "RelativeDocumentMoniker": "Bai9\\Student.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Student.cs",
+              "RelativeToolTip": "Bai9\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:37:25.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai9.cs",
+              "DocumentMoniker": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Bai9.cs",
+              "RelativeDocumentMoniker": "Bai9\\Bai9.cs",
+              "ToolTip": "D:\\KI6\\CSHARP\\BAITAP LINQ\\BAI9\\Bai9\\Bai9\\Bai9.cs",
+              "RelativeToolTip": "Bai9\\Bai9.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T16:37:13.869Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
